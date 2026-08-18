@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F1EAE0"/>
+  <rect x="90" y="90" width="220" height="450" fill="#A8532F"/>
+  <rect x="110" y="130" width="180" height="370" fill="#8A4124"/>
+  <text x="390" y="300" font-family="Georgia, serif" font-size="150" fill="#2B2723">Siv</text>
+  <text x="392" y="360" font-family="Georgia, serif" font-size="44" font-style="italic" fill="#A8532F">woven slow, kept long</text>
+  <text x="392" y="450" font-family="Arial, sans-serif" font-size="26" fill="#6B6155" letter-spacing="6">HAND-WOVEN TEXTILES · SÖDERMALM · STOCKHOLM</text>
+  <text x="392" y="520" font-family="Arial, sans-serif" font-size="22" fill="#6B6155">Heirloom throws, scarves &amp; runners in Swedish wool and linen</text>
+  <rect x="110" y="130" width="6" height="370" fill="#F1EAE0"/>
+  <rect x="130" y="130" width="6" height="370" fill="#F1EAE0"/>
+  <rect x="150" y="130" width="6" height="370" fill="#F1EAE0"/>
+</svg>

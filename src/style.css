@@ -36,7 +36,7 @@ a { color: inherit; }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.08; }
 
-h1 em, h2 em { font-style: italic; color: var(--rust); }
+h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--rust); color: var(--oat); }
 
@@ -96,10 +96,9 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .brand-name sup {
   font-family: var(--font-body);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   color: var(--rust);
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   margin-left: 0.4rem;
 }
 
@@ -115,7 +114,6 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   text-decoration: none;
   font-size: 0.82rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--ink-soft);
   padding: 0.3rem 0;
   position: relative;
@@ -197,7 +195,6 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.95rem 2rem;
   border: 1px solid transparent;
   cursor: pointer;
@@ -247,7 +244,7 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(43, 39, 35, 0.9) 0%, rgba(43, 39, 35, 0.32) 55%, rgba(43, 39, 35, 0.45) 100%);
+  background: rgba(43,39,35,0.78);
 }
 
 .hero-content {
@@ -259,9 +256,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--rust);
   margin-bottom: 1.1rem;
   font-weight: 600;
@@ -293,7 +289,6 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   padding: 1.4rem 1.6rem;
   background: rgba(43, 39, 35, 0.4);
   -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
   transform: rotate(2deg);
 }
 
@@ -308,9 +303,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 .fact-cap {
   display: block;
   margin-top: 0.5rem;
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: rgba(241, 234, 224, 0.8);
   line-height: 1.6;
 }
@@ -371,7 +365,7 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .coll-img { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
 
-.coll-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s; }
+.coll-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 300ms; }
 
 .coll-card:hover .coll-img img { transform: scale(1.05); }
 
@@ -397,9 +391,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 .coll-meta {
   display: block;
   margin: 0 1.6rem;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--rust);
   font-weight: 600;
 }
@@ -489,9 +482,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 }
 
 .num-label {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--ink-soft);
 }
 
@@ -522,8 +514,7 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .page-hero {
   padding: 11rem 2rem 5.5rem;
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(180deg, var(--oat-dim), var(--oat));
+  background: var(--oat-dim);
 }
 
 .page-hero h1 {
@@ -533,8 +524,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .page-hero .lede { color: var(--ink-soft); max-width: 52ch; }
 
-.page-hero-studio { background: linear-gradient(180deg, #DCCFC0, var(--oat)); }
-.page-hero-contact { background: linear-gradient(180deg, #E4DED2, var(--oat)); }
+.page-hero-studio { background: rgba(220,207,192,0.78); }
+.page-hero-contact { background: rgba(228,222,210,0.78); }
 
 /* ── Pieces (collection page) ── */
 
@@ -560,9 +551,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   left: 0.9rem;
   background: var(--ink);
   color: var(--oat);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   padding: 0.4rem 0.8rem;
 }
 
@@ -649,9 +639,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 }
 
 .studio-meta span:last-child {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--ink-soft);
 }
 
@@ -743,9 +732,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 .field { display: grid; gap: 0.4rem; }
 
 .field label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--rust);
   font-weight: 600;
 }
@@ -765,7 +753,7 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--rust);
 }
 
@@ -798,8 +786,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible { opacity: 1; transform: none; }
@@ -834,9 +822,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 .footer-cols { display: flex; gap: 4rem; flex-wrap: wrap; }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--rust);
   margin-bottom: 1rem;
   font-weight: 600;

@@ -99,7 +99,7 @@ export function renderFooter() {
           <div class="footer-col">
             <h4>Hours</h4>
             <ul>
-              <li><span style="color:var(--ink-soft)">Mon–Thu 10–17 · Fri 10–18 open studio</span></li>
+              <li><span style="color:var(--ink-soft)">Mon–Thu 10–17, Fri 10–18, open studio</span></li>
               <li><span style="color:var(--ink-soft)">Commissions all year round</span></li>
             </ul>
           </div>

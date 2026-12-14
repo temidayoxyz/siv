@@ -860,3 +860,114 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   .hero-media img { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* ── Homepage loom hero (homepage only) ── */
+
+body.page-home .hero--loom {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  grid-template-areas: "content media";
+  min-height: 100svh;
+  align-items: stretch;
+  background: var(--oat);
+  overflow: visible;
+}
+
+body.page-home .hero--loom .hero-media {
+  grid-area: media;
+  position: relative;
+  inset: auto;
+  z-index: 0;
+  min-height: 100%;
+  overflow: hidden;
+}
+
+body.page-home .hero--loom .hero-media img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  filter: none;
+  object-position: center;
+}
+
+body.page-home .hero--loom .hero-media::after { display: none; }
+
+body.page-home .hero--loom .hero-content {
+  grid-area: content;
+  align-self: start;
+  max-width: none;
+  margin: 0;
+  padding: 7.2rem 3rem 2.5rem max(2rem, calc((100vw - 1240px) / 2 + 2rem));
+}
+
+body.page-home .hero--loom h1 {
+  color: var(--ink);
+  font-size: clamp(2.9rem, 6vw, 5.2rem);
+  text-wrap: balance;
+}
+
+body.page-home .hero--loom h1 em { color: var(--rust-deep); }
+body.page-home .hero--loom .lede { color: var(--ink-soft); font-size: 1.08rem; }
+body.page-home .hero--loom .hero-actions { margin-bottom: 2rem; }
+
+body.page-home .hero--loom .weave-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  max-width: 560px;
+}
+
+body.page-home .hero--loom .swatch { display: grid; gap: 0.35rem; }
+body.page-home .hero--loom .swatch-colour { display: block; height: 42px; }
+body.page-home .hero--loom .swatch-rust { background: var(--rust); }
+body.page-home .hero--loom .swatch-sage { background: var(--sage); }
+body.page-home .hero--loom .swatch-ink { background: var(--ink-soft); }
+body.page-home .hero--loom .swatch-name { font-weight: 600; font-size: 0.92rem; color: var(--ink); }
+body.page-home .hero--loom .swatch-meta { font-size: 0.8rem; color: var(--ink-soft); line-height: 1.45; }
+
+body.page-home .hero--loom .hero-fact {
+  grid-area: media;
+  position: relative;
+  top: auto;
+  right: auto;
+  align-self: end;
+  justify-self: start;
+  z-index: 2;
+  margin: 0 0 2rem -3.25rem;
+  background: var(--oat);
+  border: 1px solid var(--line);
+  transform: none;
+  text-align: left;
+  padding: 1.3rem 1.5rem;
+}
+
+body.page-home .hero--loom .fact-big { color: var(--rust-deep); font-size: 2.3rem; }
+body.page-home .hero--loom .fact-cap { color: var(--ink-soft); letter-spacing: 0.04em; }
+
+@media (max-width: 820px) {
+  body.page-home .hero--loom {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "content" "media";
+    min-height: 0;
+  }
+  body.page-home .hero--loom .hero-content { padding: 6.8rem 1.25rem 2.4rem; }
+  body.page-home .hero--loom h1 { font-size: clamp(2.5rem, 11vw, 3.2rem); }
+  body.page-home .hero--loom .hero-media { height: 340px; min-height: 0; }
+  body.page-home .hero--loom .hero-fact {
+    display: block;
+    align-self: end;
+    justify-self: stretch;
+    margin: 0 1.25rem 1.25rem;
+  }
+  body.page-home .hero--loom .weave-strip { gap: 0.7rem; }
+  body.page-home .hero--loom .swatch-colour { height: 32px; }
+  body.page-home .hero--loom .swatch-name { font-size: 0.84rem; }
+  body.page-home .hero--loom .swatch-meta { font-size: 0.74rem; }
+}
+
+body.page-home #site-header .nav-list a.btn-rust { color: var(--oat); }
+
+/* Solid masthead over the full-height loom photo until the page scrolls */
+@media (min-width: 821px) {
+  body.page-home #site-header:not(.scrolled) { background: var(--oat); }
+}
